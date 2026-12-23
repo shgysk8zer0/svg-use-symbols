@@ -86,7 +86,7 @@
   },
   "dependencies": {
     "@shgysk8zer0/consts": "^1.0.8",
-    "@shgysk8zer0/npm-utils": "^1.2.0",
+    "@shgysk8zer0/npm-utils": "^1.2.2",
     "cheerio": "^1.2.0",
     "commander": "^15.1.0"
   }
